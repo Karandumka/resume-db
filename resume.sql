@@ -17,7 +17,7 @@ VALUES
 SELECT * FROM users;
 
 SELECT * FROM users
-WHERE email = 'karan@example.com';
+WHERE email = 'bhanu@example.com';
 
 CREATE TABLE resumes (
     id INT AUTO_INCREMENT PRIMARY KEY,
