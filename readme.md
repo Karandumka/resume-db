@@ -231,4 +231,4 @@ resume.sql
 
 # Author
 
-**Bhanu Joshi**
+**Karan Dumka**
